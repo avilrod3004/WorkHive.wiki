@@ -1,4 +1,4 @@
 ## Contenido
 
 - [Home](./Home)
-- [Documentación del proyecto](./Documentacion-del-proyecto)
+- [Documentación del proyecto](https://github.com/avilrod3004/WorkHive/wiki/Documentacion%E2%80%90del%E2%80%90proyecto)
