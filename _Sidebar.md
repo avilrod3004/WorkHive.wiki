@@ -5,6 +5,6 @@
 * Scrum
   * [Sprint 1](https://github.com/avilrod3004/WorkHive/wiki/Sprint-1)
 
-* Formación
+* [Formación](https://github.com/avilrod3004/WorkHive/wiki/Formacion)
 
 * Proyecto
