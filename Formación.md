@@ -1,4 +1,4 @@
-# Express.JS
+# Express.js
 
 Express.js es un framework minimalista y flexible para Node.js que facilita la creación de aplicaciones web y APIs. Proporciona un conjunto robusto de características para el desarrollo web y móvil, incluyendo un sistema de enrutamiento eficiente y la capacidad de gestionar middleware, lo que permite añadir funcionalidades adicionales a las aplicaciones de manera sencilla.
 ##Principales ventajas de usar Express.js:
