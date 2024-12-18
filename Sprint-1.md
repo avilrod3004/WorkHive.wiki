@@ -2,7 +2,7 @@
 Familiarizarse con las tecnologías del stack MERN.
 
 ### Roles
-- **Scrum Master:** Ana
+- **Scrum Master:** Aitana
 - **Product Owner:** Luis
 - **Equipo de desarrollo:** Todos
 
