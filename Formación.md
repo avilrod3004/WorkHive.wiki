@@ -168,7 +168,7 @@ La especificación de tipos y parámetros en los comentarios ayuda a identificar
 ### Generación automática de documentación
 Permite ahorrar tiempo y esfuerzo al crear documentación en diversos formatos de manera automática.
 
-## Por qué es interesante añadir JSDoc en un proyecto
+## ¿Por qué es interesante añadir JSDoc en un proyecto?
 
 1. **Promueve buenas prácticas**:
    - Fomenta la escritura de código bien documentado, esencial para la colaboración y escalabilidad.
