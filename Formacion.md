@@ -97,7 +97,7 @@ res.send('Respuesta a una solicitud GET en /ruta-ejemplo');
 });
 ```
 
-### 1. Ruta POST básica:
+### 2. Ruta POST básica:
 
 ```
 app.post('/ruta-ejemplo', (req, res) => {
@@ -105,7 +105,7 @@ res.send('Respuesta a una solicitud POST en /ruta-ejemplo');
 });
 ```
 
-### 1. Uso de parámetros en las rutas:
+### 3. Uso de parámetros en las rutas:
 
 ```
 app.get('/usuarios/:id', (req, res) => {
@@ -116,7 +116,7 @@ res.send(`Usuario con ID: ${userId}`);
 
 Aquí, `:id` es un parámetro de ruta que puedes acceder mediante `req.params.id`.
 
-### 1. Manejo de todas las solicitudes HTTP en una ruta:
+### 4. Manejo de todas las solicitudes HTTP en una ruta:
 
 ```
 app.all('/todas-las-solicitudes', (req, res) => {
