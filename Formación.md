@@ -182,7 +182,7 @@ Permite ahorrar tiempo y esfuerzo al crear documentación en diversos formatos d
 4. **Integración con herramientas de desarrollo**:
    - Los entornos de desarrollo integrados (IDEs) reconocen las anotaciones de JSDoc, ofreciendo autocompletado y validación de tipos.
 
-## Recursos adicionales
+## Fuentes
 
 - **Aprender más sobre JSDoc**: [Documentación oficial de JSDoc](https://jsdoc.app/)
 - **Tutorial en video**: [Consejo: Aprende a Documentar tu Código Javascript | JSDoc](https://www.youtube.com/watch?v=r0H-acWQS6c)
