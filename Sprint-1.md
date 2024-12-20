@@ -16,7 +16,7 @@ Familiarizarse con las tecnologías del stack MERN.
 | Configurar un servidor básico con Express que devuelva "Hola Mundo" | Ángel | Por hacer | 2 |
 | Crear una ruta en Express que devuelva datos en formato JSON | Ángel | Por hacer | 3 |
 | Explorar cómo funciona la Wiki del repositorio | Aitana | Por hacer | 1 |
-| Crear una página principal en la Wiki con el título "Scrum" | Aitana | 2 |
+| Crear una página principal en la Wiki con el título "Scrum" | Aitana | Por hacer | 2 |
 | Documentar roles de Scrum en una subpágina de la Wiki | Aitana | Por hacer | 3 |
 | Investigar JSDoc: qué es y cómo funciona | Ángel | Por hacer | 4 |
 | Crear ejemplos de JSDoc en funciones simples de JavaScript | Ángel | Por hacer | 5 |
