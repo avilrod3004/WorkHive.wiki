@@ -8,5 +8,7 @@
 * Formación
   * [JSDoc](https://github.com/avilrod3004/WorkHive/wiki/JSDoc)
   * [Express.js](https://github.com/avilrod3004/WorkHive/wiki/Express.js)
+  * [MongoDB](https://github.com/avilrod3004/WorkHive/wiki/Explorando-MongoDB...)
+  * [Crear una base de datos en MongoDB](https://github.com/avilrod3004/WorkHive/wiki/Crear-base-de-datos-MongoDB)
 
 * Proyecto
