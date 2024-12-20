@@ -1,1 +1,1 @@
-Welcome to the WorkHive wiki!
+WorkHive es un gestor de tareas como herramienta digital que permite organizar, crear y colaborar en proyectos de manera visual e interactiva, además de poder gestionar los permisos de usuarios colaboradores cuando se crea un proyecto.
