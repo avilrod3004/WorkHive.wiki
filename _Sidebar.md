@@ -3,6 +3,7 @@
 [Documentación del proyecto](https://github.com/avilrod3004/WorkHive/wiki)
 * Scrum
   * [Sprint 1](https://github.com/avilrod3004/WorkHive/wiki/Sprint-1)
+  * [Sprint 2](https://github.com/avilrod3004/WorkHive/wiki/Sprint-2)
 
 * Formación
   * [JSDoc](https://github.com/avilrod3004/WorkHive/wiki/JSDoc)
