@@ -21,3 +21,23 @@ Familiarizarse con las tecnologías del stack MERN.
 | Investigar JSDoc: qué es y cómo funciona | Ángel | Terminado | 4 |
 | Crear ejemplos de JSDoc en funciones simples de JavaScript | Ángel | Terminado | 5 |
 | Crear el primer sprint y asignar tareas en Github Project | Aitana | Terminado | 4 |
+
+
+
+
+
+
+
+## Retrospectiva Sprint 1 (16-23 de diciembre) 
+
+**Qué funcionó bien:** 
+
+- Buena comunicación, buen resultado y exposición de las tareas. 
+
+**Qué mejorar:** 
+
+- Mejorar las Daily Standups: mejor comunicación. 
+
+**Acciones de mejora:** 
+
+- Reducir tiempo de las reuniones y ser más específicos, creando turnos para cada uno.
