@@ -4,6 +4,7 @@
 * Scrum
   * [Sprint 1](https://github.com/avilrod3004/WorkHive/wiki/Sprint-1)
   * [Sprint 2](https://github.com/avilrod3004/WorkHive/wiki/Sprint-2)
+  * [Sprint 3](https://github.com/avilrod3004/WorkHive/wiki/Sprint-3)
 
 * Formación
   * [JSDoc](https://github.com/avilrod3004/WorkHive/wiki/JSDoc)
