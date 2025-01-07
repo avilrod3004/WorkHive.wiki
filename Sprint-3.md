@@ -9,14 +9,14 @@ Continuar las tareas del Sprint 2 que no dio tiempo a finalizar y añadir seguri
 ### Tareas del Sprint
 | Tarea                   | Responsable | Estado     | Prioridad |
 |-------------------------|-------------|------------|-----------|
-| Añadir manejadores de errores al index | Ángel | Todo  | 1 |
-| Crear la seguridad del proyecto y emplearla en el controlador | Ángel | Todo  | 2 |
-| Añadir comentarios JSDoc que quedaban pendientes | Ángel | Todo | 3 |
-| Desarrollo formulario de inicio de sesión | Aitana | Todo | 1 |
-| Desarrollo formulario de registro | Aitana | Todo | 1 |
-| Continuar diseño aplicación y prototipado en Figma | Marta | Todo | 1 |
-| Desarollo página de inicio | Marta | Todo | 2 |
-| Desarrollo enrutamiento aplicacion | Marta | Todo | 3 |
+| Añadir manejadores de errores al index | Ángel | Finalizado | 1 |
+| Crear la seguridad del proyecto y emplearla en el controlador | Ángel | Finalizado | 2 |
+| Añadir comentarios JSDoc que quedaban pendientes | Ángel | Finalizado | 3 |
+| Desarrollo formulario de inicio de sesión | Aitana | Finalizado | 1 |
+| Desarrollo formulario de registro | Aitana | Finalizado | 1 |
+| Continuar diseño aplicación y prototipado en Figma | Marta | Finalizado | 1 |
+| Desarollo página de inicio | Marta | Finalizado | 2 |
+| Desarrollo enrutamiento aplicacion | Marta | Finalizado | 3 |
 
 
 
@@ -25,12 +25,12 @@ Continuar las tareas del Sprint 2 que no dio tiempo a finalizar y añadir seguri
 
 **Qué funcionó bien:** 
 
-- 
+- Todas las tareas asignadas se realizaron en el tiempo establecido.
 
 **Qué mejorar:** 
 
-- 
+- Seguir puliendo el diseño y algunas pantallas del frontend.
 
 **Acciones de mejora:** 
 
-- 
+- Pulir diseño en Figma y mejorar las funcionalidades del frontend.
