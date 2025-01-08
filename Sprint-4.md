@@ -17,3 +17,20 @@ Terminar backend y perfilar el diseño.
 | Terminar diseño | Marta y Ángel | Por hacer | 3 |
 | Perfil del usuario | Aitana | Por hacer | 2 |
 | Formulario del perfil del usuario | Aitana | Por hacer | 2 |
+
+
+
+
+## Retrospectiva Sprint 3 (8 de enero- 12 de enero) 
+
+**Qué funcionó bien:** 
+
+- 
+
+**Qué mejorar:** 
+
+- 
+
+**Acciones de mejora:** 
+
+- 
