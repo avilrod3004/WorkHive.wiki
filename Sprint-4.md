@@ -18,6 +18,7 @@ Terminar backend y perfilar el diseño.
 | Terminar diseño | Marta y Ángel | Por hacer | 3 |
 | Perfil del usuario | Aitana | Por hacer | 2 |
 | Formulario del perfil del usuario | Aitana | Por hacer | 2 |
+| Arreglar SessionChecker | Ángel | Por hacer | 4 |
 
 
 
