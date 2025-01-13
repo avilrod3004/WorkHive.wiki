@@ -11,6 +11,7 @@ Comprobar funcionamiento del backend, integrarlo con el frontend e iniciar CSS y
 |-------------------------|-------------|------------|-----------|
 | Terminar diseño | Marta | En proceso | 1 |
 | Iniciar CSS - Hacer variables | Marta | Por hacer | 2 |
+| Terminar router y crear componentes | Marta | En proceso | 3 |
 | Iniciar CSS - Integrar modo oscuro | Marta | Por hacer | 3 |
 | Comprobar funcionamiento del backend | Ángel | Por hacer | 1 |
 | Integrar backend con el frontend | Ángel | Por hacer | 2 |
