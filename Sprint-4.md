@@ -15,7 +15,7 @@ Terminar backend y perfilar el diseño.
 | Configurar Firebase Authetication | Ángel | Terminado | 2 |
 | Arreglar SessionChecker | Ángel | Terminado | 3 |
 | Hacer README del backend | Ángel | Terminado | 4 |
-| Terminar router y crear componentes | Marta | Terminado | 2 |
+| Terminar router y crear componentes | Marta | En proceso | 2 |
 | Terminar diseño | Marta | En proceso | 3 |
 | Perfil del usuario | Aitana | Terminado | 2 |
 | Formulario del perfil del usuario | Aitana | Terminado | 3 |
@@ -35,4 +35,4 @@ Terminar backend y perfilar el diseño.
 
 **Acciones de mejora:** 
 
-- Revisar el contenido de este sprint y empezar el frontend
+- Revisar el contenido de este sprint y empezar en profundidad con el frontend
