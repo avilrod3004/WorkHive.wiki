@@ -13,7 +13,7 @@ Terminar backend y perfilar el diseño.
 | Desarrollo de la entidad Tarea  | Aitana | Terminado  | 1 |
 | Configurar Cloudinary | Ángel | Terminado | 1 |
 | Configurar Firebase Authetication | Ángel | Terminado | 2 |
-| Hacer README del backend | Ángel | Terminado | 5 |
+| Hacer README del backend | Ángel | Terminado | 4 |
 | Terminar router y crear componentes | Marta | Terminado | 2 |
 | Terminar diseño | Marta | En proceso | 3 |
 | Perfil del usuario | Aitana | Terminado | 2 |
