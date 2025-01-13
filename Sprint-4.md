@@ -23,7 +23,7 @@ Terminar backend y perfilar el diseño.
 
 
 
-## Retrospectiva Sprint 4 (8 de enero- 12 de enero) 
+## Retrospectiva Sprint 4 (8 de enero - 12 de enero) 
 
 **Qué funcionó bien:** 
 
