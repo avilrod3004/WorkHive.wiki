@@ -7,6 +7,7 @@
   * [Sprint 3](https://github.com/avilrod3004/WorkHive/wiki/Sprint-3)
   * [Sprint 4](https://github.com/avilrod3004/WorkHive/wiki/Sprint-4)
   * [Sprint 5](https://github.com/avilrod3004/WorkHive/wiki/Sprint-5)
+  * [Sprint 6](https://github.com/avilrod3004/WorkHive/wiki/Sprint-6)
 
 * Formación
   * [JSDoc](https://github.com/avilrod3004/WorkHive/wiki/JSDoc)
