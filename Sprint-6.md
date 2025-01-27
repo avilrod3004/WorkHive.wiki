@@ -17,7 +17,7 @@ Comprobar funcionamiento del backend, integrarlo con el frontend e iniciar CSS y
 | Desplegar y documentar backend  | Aitana | Por hacer | 1 |
 
 
-## Retrospectiva Sprint 5 (13 de enero- 19 de enero) 
+## Retrospectiva Sprint 6 (13 de enero- 19 de enero) 
 
 **Qué funcionó bien:** 
 
