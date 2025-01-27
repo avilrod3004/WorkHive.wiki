@@ -1,4 +1,5 @@
 ### Objetivo del Sprint
+Terminar algunas tareas del sprint anterior.
 Últimas tareas para desplegar el frontend.
 
 ### Roles
