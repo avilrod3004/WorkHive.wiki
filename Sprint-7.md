@@ -1,6 +1,6 @@
 ### Objetivo del Sprint
 Terminar algunas tareas del sprint anterior.
-Últimas tareas para terminar el frontend.
+Últimas tareas para completar el frontend.
 
 ### Roles
 - **Scrum Master:** Aitana
