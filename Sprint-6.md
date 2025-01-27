@@ -9,12 +9,12 @@ Comprobar funcionamiento del backend, integrarlo con el frontend e iniciar CSS y
 ### Tareas del Sprint
 | Tarea                   | Responsable | Estado     | Prioridad |
 |-------------------------|-------------|------------|-----------|
-| Diseño y desarrollo página not found | Marta | En proceso | 1 |
-| Añadir clases y estilos css | Marta y Aitana | Por hacer | 2 |
+| Diseño y desarrollo página not found | Marta | Finalizado | 1 |
+| Añadir clases y estilos css | Marta y Aitana | En proceso | 2 |
 | Añadir componentes si hiciera falta | Todos | En proceso | 3 |
-| Subir cambios integración proyecto front | Ángel | Por hacer | 1 |
-| Integrar backend con el frontend | Ángel | Por hacer | 2 |
-| Desplegar y documentar backend  | Aitana | Por hacer | 1 |
+| Subir cambios integración proyecto front | Ángel | Finalizado | 1 |
+| Integrar backend con el frontend | Ángel | Finalizado | 2 |
+| Desplegar y documentar backend  | Aitana | Finalizado | 1 |
 
 
 ## Retrospectiva Sprint 6 (20 de enero- 26 de enero) 
