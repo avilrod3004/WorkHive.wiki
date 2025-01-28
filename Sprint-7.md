@@ -14,6 +14,7 @@ Terminar algunas tareas del sprint anterior.
 | Integrar backend con el frontend | Ángel | En proceso | 2 |
 | Añadir clases y estilos css | Marta y Aitana | En proceso | 1 |
 | Terminar modales | Aitana | En proceso | 1 |
+| Componente spinner | Aitana | Por hacer | 2 |
 | Documentar frontend, readme | Marta | Por hacer | 2 |
 | Añadir componentes si hiciera falta | Todos | En proceso | 2 |
 
