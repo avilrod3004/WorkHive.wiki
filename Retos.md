@@ -1,1 +1,1 @@
-uwu
+- Aprender a usar Axios y Zustand. Zustand al comienzo costaba entender como funcionaba su gestor de estado global y con Axios costaba aprender los requisitos que tenía para hacer peticiones HTTP ya que ciertos métodos no se lograba que funcionasen correctamente.
