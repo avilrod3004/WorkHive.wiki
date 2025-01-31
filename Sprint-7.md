@@ -23,7 +23,7 @@ Terminar algunas tareas del sprint anterior.
 
 **Qué funcionó bien:** 
 
-- 
+- Todas las tareas se han terminado a tiempo.
 
 **Qué mejorar:** 
 
