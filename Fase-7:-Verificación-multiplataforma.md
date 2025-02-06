@@ -32,7 +32,7 @@ Apurando con DevTools para ver que funciona el responsive:
 
 Usando la tecnología asistida integrada en Linux de lector de pantalla Orca, se ha probado a activarlo y navegar por la web:
 
-(Vídeo usando Orca)[https://www.youtube.com/watch?v=jjqDuRGNgVI]
+[Vídeo usando Orca](https://www.youtube.com/watch?v=jjqDuRGNgVI)
 
 
 En general se visualiza correctamente la web en varios navegadores, notando que le cuesta un poco mas en Firefox. En cuanto a dispositivo móvil o tablet, hay que ajustar algunas cosas pero por general es lo esperado. Con la accesibilidad y probando con el lector de pantalla funciona bien aunque se podría ajustar un poco más sobre todo cuando carga la web.
