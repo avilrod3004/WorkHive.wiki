@@ -22,5 +22,5 @@
   * [Guía de usuario](https://github.com/avilrod3004/WorkHive/wiki/Gu%C3%ADa-de-usuario)
   * [Accesibilidad](https://github.com/avilrod3004/WorkHive/wiki/Accesibilidad)
 
-       1. [Fase 3](https://github.com/avilrod3004/WorkHive/wiki/Fase-3:-An%C3%A1lisis-de-principios,-pautas-y-niveles-de-conformidad)
+      * [Fase 3](https://github.com/avilrod3004/WorkHive/wiki/Fase-3:-An%C3%A1lisis-de-principios,-pautas-y-niveles-de-conformidad)
  
