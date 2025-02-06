@@ -1,6 +1,8 @@
 Realizando el informe mediante TAW de varias pantallas tenemos los siguientes resúmenes.
 
-![][image1]![][image2]![][image3]
+![](https://github.com/avilrod3004/WorkHive/blob/main/wiki_images/accesibilidad_angel/accesibilidad-fase02-01.png)
+![](https://github.com/avilrod3004/WorkHive/blob/main/wiki_images/accesibilidad_angel/accesibilidad-fase02-02.png)
+![](https://github.com/avilrod3004/WorkHive/blob/main/wiki_images/accesibilidad_angel/accesibilidad-fase02-03.png)
 
 Los problemas que podemos encontrar son los siguientes:
 
