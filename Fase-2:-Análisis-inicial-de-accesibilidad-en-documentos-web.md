@@ -1,18 +1,3 @@
-**Objetivo:** Identificar problemas de accesibilidad en páginas web existentes o en partes del proyecto asignado.
-
-### **Tareas:**
-
-* Seleccionar una página web para analizar.  
-* Utilizar herramientas automáticas como WAVE, Lighthouse o TAW para detectar problemas técnicos.  
-* Realizar pruebas manuales para verificar aspectos no detectables automáticamente, como etiquetas semánticas correctas o textos alternativos descriptivos.  
-* Documentar los problemas encontrados:  
-  * Tipo de problema (contraste, navegación, etiquetas, etc.).  
-  * Ubicación exacta dentro del sitio.  
-  * Impacto en la experiencia del usuario.
-
-**Entrega:** Informe parcial con los resultados del análisis inicial.  
----
-
 Realizando el informe mediante TAW de varias pantallas tenemos los siguientes resúmenes.
 
 ![][image1]![][image2]![][image3]
