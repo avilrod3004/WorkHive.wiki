@@ -21,3 +21,5 @@
   * [Como ejecutar el proyecto en local](https://github.com/avilrod3004/WorkHive/wiki/Ejecutar-el-proyecto-en-local)
   * [Guía de usuario](https://github.com/avilrod3004/WorkHive/wiki/Gu%C3%ADa-de-usuario)
   * [Accesibilidad](https://github.com/avilrod3004/WorkHive/wiki/Accesibilidad)
+      3. [Fase 3](https://github.com/avilrod3004/WorkHive/wiki/Fase-3:-An%C3%A1lisis-de-principios,-pautas-y-niveles-de-conformidad)
+ 
