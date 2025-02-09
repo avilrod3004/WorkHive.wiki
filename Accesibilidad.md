@@ -7,3 +7,4 @@
 * [Fase 5](https://github.com/avilrod3004/WorkHive/wiki/Fase-5:-Implementaci%C3%B3n-para-alcanzar-el-nivel-deseado)
 * [Fase 6](https://github.com/avilrod3004/WorkHive/wiki/Fase-6:-Verificaci%C3%B3n-mediante-test-externos)
 * [Fase 7](https://github.com/avilrod3004/WorkHive/wiki/Fase-7:-Verificaci%C3%B3n-multiplataforma)
+* [Fase 8](https://github.com/avilrod3004/WorkHive/wiki/Fase-8:-An%C3%A1lisis-y-estrategias-para-mejorar-visibilidad-en-buscadores)
